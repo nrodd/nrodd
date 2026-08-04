@@ -1,1 +1,1 @@
-<img width="512" height="423" alt="Hugo_Simberg_Garden_of_Death" src="https://github.com/user-attachments/assets/43ff36e9-5448-4dfe-8bf0-7259bb94e625" />
+<img width="600" height="360" alt="cityblocks" src="https://github.com/user-attachments/assets/a8771995-751b-430f-bfeb-f774b1fc44f5" />
